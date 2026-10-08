@@ -1,0 +1,222 @@
+[
+  {
+    "sku": "T23",
+    "name": "Vintage Heavyweight Drop Shoulder Tee",
+    "category": "Drop Shoulder",
+    "price_bdt": 380,
+    "stock": 45,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "fabric": "100% Combed Compact Cotton, 240 GSM",
+    "notes": "Acid wash finish, pre-shrunk, ideal for large front DTF chest art & high-temp cures."
+  },
+  {
+    "sku": "T10",
+    "name": "Essential Street Minimal Crewneck Tee",
+    "category": "T-Shirt",
+    "price_bdt": 280,
+    "stock": 120,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "fabric": "100% Ring-Spun Cotton, 190 GSM",
+    "notes": "Silicone softened wash, smooth ultra-flat weave for fine-detail DTF halftones."
+  },
+  {
+    "sku": "T15",
+    "name": "Raw-Edge Acid Washed Boxy Tee",
+    "category": "Drop Shoulder",
+    "price_bdt": 420,
+    "stock": 8,
+    "sizes": [
+      "L",
+      "XL"
+    ],
+    "fabric": "Heavy Carded Cotton, 260 GSM",
+    "notes": "Distressed collar & sleeve cuffs. Excellent contrast on opaque white DTF ink."
+  },
+  {
+    "sku": "T04",
+    "name": "Oversized Mock-Neck Streetwear Tee",
+    "category": "Drop Shoulder",
+    "price_bdt": 450,
+    "stock": 0,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "fabric": "Double-Knit Interlock Cotton, 250 GSM",
+    "notes": "High-density 1.5-inch mock neck collar. Re-stocking scheduled for next production cycle."
+  },
+  {
+    "sku": "H01",
+    "name": "Heavyweight Boxy Kangaroo Hoodie",
+    "category": "Hoodie",
+    "price_bdt": 750,
+    "stock": 34,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "fabric": "Heavy Brushed Fleece (80% Cotton / 20% Poly), 380 GSM",
+    "notes": "Double-layered hood with no eyelet drawstrings; seamless flat back panel for oversize prints."
+  },
+  {
+    "sku": "H08",
+    "name": "Overdyed French Terry Pullover Hoodie",
+    "category": "Hoodie",
+    "price_bdt": 680,
+    "stock": 5,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "fabric": "100% Organic French Terry, 340 GSM",
+    "notes": "Cold garment dyed, unbrushed loop interior, heat-resistant collar ribbing for DTF heat press."
+  },
+  {
+    "sku": "H14",
+    "name": "Industrial Zip-Up Heavy Thermal Hoodie",
+    "category": "Hoodie",
+    "price_bdt": 850,
+    "stock": 0,
+    "sizes": [
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "fabric": "Waffle Thermal Lined Heavy Fleece, 420 GSM",
+    "notes": "Gunmetal YKK 2-way zip, split kangaroo pocket, split chest print friendly."
+  },
+  {
+    "sku": "H22",
+    "name": "Dropped-Shoulder Cropped Street Hoodie",
+    "category": "Hoodie",
+    "price_bdt": 720,
+    "stock": 18,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "fabric": "Dense Cotton-Rich Fleece, 360 GSM",
+    "notes": "Cinched ribbed hem, wide sleeves, trending oversized box cut with smooth print surface."
+  },
+  {
+    "sku": "P10",
+    "name": "Tactical 6-Pocket Modular Cargo Pant",
+    "category": "Pant",
+    "price_bdt": 690,
+    "stock": 28,
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "fabric": "Cotton Ripstop Canvas, 280 GSM",
+    "notes": "Reinforced knee darts, flap velcro cargo pockets, pocket flap DTF ready."
+  },
+  {
+    "sku": "P03",
+    "name": "Heavy French Terry Relaxed Sweatpants",
+    "category": "Pant",
+    "price_bdt": 550,
+    "stock": 4,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "fabric": "100% Combed Cotton Terry, 350 GSM",
+    "notes": "Internal braided drawstring, deep welt side pockets, vertical shin DTF print area."
+  },
+  {
+    "sku": "P18",
+    "name": "Wide-Leg Parachute Utility Track Pant",
+    "category": "Pant",
+    "price_bdt": 620,
+    "stock": 0,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "fabric": "Matte Taslan Crinkle Nylon with Cotton Lining, 180 GSM",
+    "notes": "Bungee toggle ankle cuffs, waterproof coating, suitable for low-temp DTF film adhesive."
+  },
+  {
+    "sku": "P07",
+    "name": "Vintage Washed Carpenter Denim Pant",
+    "category": "Pant",
+    "price_bdt": 780,
+    "stock": 22,
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "fabric": "100% Rigid Denim Twill, 13.5 oz (450 GSM)",
+    "notes": "Utility hammer loop, triple needle side seams, rear pocket patch print approved."
+  },
+  {
+    "sku": "D01",
+    "name": "Standard Gang Sheet 24\" x 39\" (A1 Roll)",
+    "category": "DTF Print",
+    "price_bdt": 450,
+    "stock": 85,
+    "sizes": [
+      "24in x 39in"
+    ],
+    "fabric": "Cold/Warm Peel Premium PET Matte Film, 75 Micron",
+    "notes": "CMYK + High-Opacity White underbase with ultra-fine TPU adhesive powder."
+  },
+  {
+    "sku": "D05",
+    "name": "Master Gang Sheet 24\" x 78\" (2-Meter Roll)",
+    "category": "DTF Print",
+    "price_bdt": 850,
+    "stock": 52,
+    "sizes": [
+      "24in x 78in"
+    ],
+    "fabric": "Double-Matte Instant Peel Polyester Film, 90 Micron",
+    "notes": "Zero ink bleed, sharp gradient transitions down to 2pt text lines for streetwear graphics."
+  },
+  {
+    "sku": "D10",
+    "name": "Sample Swatch & Neck Label Gang Sheet",
+    "category": "DTF Print",
+    "price_bdt": 180,
+    "stock": 6,
+    "sizes": [
+      "12in x 19in"
+    ],
+    "fabric": "Soft-Hand Feel Super Stretch PET Film, 75 Micron",
+    "notes": "Specially formulated for inside neck labels and stretch-test brand tags without itching."
+  },
+  {
+    "sku": "D20",
+    "name": "High-Density Neon/Fluorescent DTF Transfer",
+    "category": "DTF Print",
+    "price_bdt": 650,
+    "stock": 15,
+    "sizes": [
+      "24in x 39in"
+    ],
+    "fabric": "Fluor-Enabled 8-Color Channel PET Film",
+    "notes": "UV-reactive neon yellow & pink highlights, extreme wash fastness (50+ cycles guaranteed)."
+  }
+]
